@@ -69,12 +69,35 @@ const About = () => {
           </div>
         </div>
 
-        {/* Call-to-Action */}
-        <div className="text-center mt-12">
-          <button className="bg-orange-500 text-white px-6 md:px-8 py-3 md:py-4 rounded-full text-lg md:text-xl font-semibold hover:bg-orange-600 transition">
-            Help Homeless Animals 🐾
-          </button>
-        </div>
+       {/* Unique Emotional Slogan */}
+<div className="relative text-center mt-12">
+  {/* Floating Paw Icons behind the slogan */}
+  <div className="absolute inset-0 pointer-events-none">
+    {[...Array(6)].map((_, i) => (
+      <div
+        key={i}
+        className="absolute text-orange-200 text-4xl animate-bounce opacity-20"
+        style={{
+          top: `${Math.random() * 80 + 10}%`,
+          left: `${Math.random() * 80 + 10}%`,
+          animationDuration: `${2 + Math.random() * 2}s`,
+        }}
+      >
+        🐾
+      </div>
+    ))}
+  </div>
+
+  {/* Gradient Headline */}
+  <h2 className="text-3xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-yellow-500 animate-pulse">
+    🐾 Hope for the Helpless, Love for the Hopeless 🐾
+  </h2>
+
+  {/* Supporting text */}
+  <p className="text-gray-700 mt-4 text-lg md:text-xl max-w-2xl mx-auto">
+    Every paw deserves a second chance. Join us in rescuing, caring, and giving homes to animals in need.
+  </p>
+</div>
 
       </div>
     </div>
